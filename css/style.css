@@ -945,3 +945,50 @@ nav a,
 .enq {
     text-shadow: 0 1px 8px #000a
 }
+
+/* no sideways scrolling */
+html,
+body {
+    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%
+}
+
+#works {
+    overflow-x: hidden;
+    overflow-x: clip
+}
+
+/* very small phones (320 to 380 px wide) */
+@media(max-width:380px) {
+    nav {
+        gap: 10px;
+        font-size: .84rem;
+        flex-wrap: wrap
+    }
+
+    .feat {
+        padding: 22px 5vw
+    }
+
+    .feat div {
+        padding: 0 8px;
+        min-width: 0;
+        gap: 10px
+    }
+
+    .feat .ico {
+        width: 30px;
+        height: 30px
+    }
+
+    .feat p {
+        font-size: .78rem;
+        overflow-wrap: anywhere
+    }
+}
+
+.feat div,
+.cc {
+    min-width: 0
+}
